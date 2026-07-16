@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/db/index.ts","./src/db/seed.ts","./src/services/calculations.test.ts","./src/services/calculations.ts","./src/services/importexport.test.ts","./src/services/importexport.ts","./src/services/pwa.ts","./src/utils/dates.ts","./src/utils/money.ts","./vite-env.d.ts"],"version":"5.9.3"}
