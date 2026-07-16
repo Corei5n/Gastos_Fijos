@@ -4,6 +4,5 @@ coverage
 .vite
 *.log
 package-lock.json
-pnpm-lock.yaml
 vite.config.js
 tsconfig.node.tsbuildinfo
